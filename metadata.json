@@ -1,0 +1,6 @@
+{
+  "name": "MEETMIND AI",
+  "description": "AI-powered meeting transcription, structured summarization, bilingual English/Telugu analysis, and intelligent task management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
